@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grandParent {
+    width: 350px;
+    height: 350px;
+    background: lightcoral;
+}
+
+.parent {
+    width: 250px;
+    height: 250px;
+    background: lightgreen;
+}
+
+.child {
+    width: 150px;
+    height: 150px;
+    background: lightskyblue;
+}
